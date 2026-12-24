@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://lockedinlarper13.github.io/sitemap.xml
